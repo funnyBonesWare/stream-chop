@@ -27,14 +27,23 @@
         "browserRequirements": "Requires JavaScript",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "license": "https://opensource.org/licenses/MIT",
-        "author": { "@type": "Person", "name": "Sahil Siddiqui", "url": "https://sahilsiddiqui.xyz/" }
+        "author": { "@type": "Person", "@id": "https://sahilsiddiqui.xyz/#person", "name": "Sahil Siddiqui", "url": "https://sahilsiddiqui.xyz/" }
       }
     </script>
     <meta name="theme-color" content="#d9d4ca" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <header class="masthead page">
+        <h1>Stream <span>Chop</span></h1>
+        <p>The network may cut a streamed reply anywhere. Your laptop rarely does. Cut this one and see which parser survives.</p>
+      </header>
+      <main class="page">
+        <p>Stream Chop cuts a streamed AI reply inside a JSON object, inside an emoji, one byte at a time or at random, then shows what a naive parser and a careful parser each make of it. Copy one TypeScript file, chop.ts, to run the same cuts on your own app.</p>
+      </main>
+      <footer class="page">Built by <a href="https://sahilsiddiqui.xyz/">Sahil Siddiqui</a>. The code is on <a href="https://github.com/funnyBonesWare/stream-chop">GitHub</a>.</footer>
+    </div>
     <noscript>Stream Chop needs JavaScript: it runs the streams in your browser.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>

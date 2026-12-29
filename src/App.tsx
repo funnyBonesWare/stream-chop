@@ -125,7 +125,10 @@ export default function App() {
         {loaded ? <Bench loaded={loaded} settings={settings} change={change} /> : !failed && <p className="page">Threading the tape…</p>}
         <Use settings={settings} />
       </main>
-      <footer className="page">The replies here are samples written by hand. Nothing is sent anywhere: the streams run inside this page.</footer>
+      <footer className="page">The replies here are samples written by hand. Nothing is sent anywhere: the streams run inside this page.
+        <br />
+        Built by <a href="https://sahilsiddiqui.xyz/">Sahil Siddiqui</a>. The code is on <a href="https://github.com/funnyBonesWare/stream-chop">GitHub</a>.
+      </footer>
     </>
   );
 }
